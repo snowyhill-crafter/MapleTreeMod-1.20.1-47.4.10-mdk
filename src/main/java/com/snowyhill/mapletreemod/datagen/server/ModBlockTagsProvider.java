@@ -32,7 +32,8 @@ public  class ModBlockTagsProvider extends BlockTagsProvider {
                 .add(
                         ModBlocks.MAPLE_RED_SAPLING.get(),
                         ModBlocks.MAPLE_ORANGE_SAPLING.get(),
-                        ModBlocks.MAPLE_YELLOW_SAPLING.get()
+                        ModBlocks.MAPLE_YELLOW_SAPLING.get(),
+                        ModBlocks.AUTUMN_BIRCH_SAPLING.get()
                 );
 
 
@@ -40,7 +41,8 @@ public  class ModBlockTagsProvider extends BlockTagsProvider {
                 .add(
                         ModBlocks.MAPLE_RED_LEAVES.get(),
                         ModBlocks.MAPLE_ORANGE_LEAVES.get(),
-                        ModBlocks.MAPLE_YELLOW_LEAVES.get()
+                        ModBlocks.MAPLE_YELLOW_LEAVES.get(),
+                        ModBlocks.AUTUMN_BIRCH_LEAVES.get()
                 );
 
 
@@ -80,12 +82,6 @@ public  class ModBlockTagsProvider extends BlockTagsProvider {
                 ModBlocks.MAPLE_WALL_HANGING_SIGN.get(),
 
                 ModBlocks.SAP_COLLECTOR.get()
-        );
-
-        this.tag(BlockTags.SAPLINGS).add(
-                ModBlocks.MAPLE_RED_SAPLING.get(),
-                ModBlocks.MAPLE_ORANGE_SAPLING.get(),
-                ModBlocks.MAPLE_YELLOW_SAPLING.get()
         );
 
 

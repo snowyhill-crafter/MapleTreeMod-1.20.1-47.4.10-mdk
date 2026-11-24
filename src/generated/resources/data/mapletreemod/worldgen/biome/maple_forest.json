@@ -6,11 +6,11 @@
       "minecraft:canyon"
     ]
   },
-  "downfall": 0.5,
+  "downfall": 0.3,
   "effects": {
-    "fog_color": 10854566,
+    "fog_color": 12638463,
     "foliage_color": 13208122,
-    "grass_color": 11050058,
+    "grass_color": 14464842,
     "mood_sound": {
       "block_search_extent": 8,
       "offset": 2.0,
@@ -83,9 +83,9 @@
       "mapletreemod:maple_red_big_tree",
       "mapletreemod:maple_orange_big_tree",
       "mapletreemod:maple_yellow_big_tree",
-      "mapletreemod:maple_forest_oak_tree",
-      "mapletreemod:maple_forest_brown_mushroom",
-      "mapletreemod:maple_forest_red_mushroom"
+      "mapletreemod:autumn_oak_tree",
+      "mapletreemod:autumn_forest_brown_mushroom",
+      "mapletreemod:autumn_forest_red_mushroom"
     ],
     [
       "minecraft:freeze_top_layer"

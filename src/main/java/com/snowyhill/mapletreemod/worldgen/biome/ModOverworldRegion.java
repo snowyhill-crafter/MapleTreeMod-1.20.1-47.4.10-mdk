@@ -19,26 +19,76 @@ public class ModOverworldRegion extends Region {
     }
 
     @Override
-    public void addBiomes(Registry<Biome> registry, Consumer<Pair<Climate.ParameterPoint, ResourceKey<Biome>>> mapper) {
+    public void addBiomes(Registry<Biome> registry,
+                          Consumer<Pair<Climate.ParameterPoint, ResourceKey<Biome>>> mapper) {
+
         VanillaParameterOverlayBuilder builder = new VanillaParameterOverlayBuilder();
+
+        // カエデの森
         new ParameterUtils.ParameterPointListBuilder()
-                .temperature(
-                        ParameterUtils.Temperature.COOL
-                )
-                .humidity(
-                        ParameterUtils.Humidity.NEUTRAL,
-                        ParameterUtils.Humidity.WET
-                )
+                .temperature(ParameterUtils.Temperature.COOL)
+                .humidity(ParameterUtils.Humidity.NEUTRAL, ParameterUtils.Humidity.WET)
                 .continentalness(
                         ParameterUtils.Continentalness.MID_INLAND,
                         ParameterUtils.Continentalness.FAR_INLAND
                 )
-                .depth(
-                        ParameterUtils.Depth.SURFACE
+                .erosion(
+                        ParameterUtils.Erosion.EROSION_2,
+                        ParameterUtils.Erosion.EROSION_3,
+                        ParameterUtils.Erosion.EROSION_4
                 )
+                .depth(ParameterUtils.Depth.SURFACE)
                 .build()
                 .forEach(point -> builder.add(point, ModBiomes.MAPLE_FOREST));
 
+        // 秋シラカバの森
+        new ParameterUtils.ParameterPointListBuilder()
+                .temperature(ParameterUtils.Temperature.COOL)
+                .humidity(ParameterUtils.Humidity.NEUTRAL)
+                .continentalness(
+                        ParameterUtils.Continentalness.MID_INLAND,
+                        ParameterUtils.Continentalness.FAR_INLAND
+                )
+                .erosion(
+                        ParameterUtils.Erosion.EROSION_2,
+                        ParameterUtils.Erosion.EROSION_3,
+                        ParameterUtils.Erosion.EROSION_4
+                )
+                .depth(ParameterUtils.Depth.SURFACE)
+                .build()
+                .forEach(point -> builder.add(point, ModBiomes.AUTUMN_BIRCH_FOREST));
+//秋めくオークの森
+        new ParameterUtils.ParameterPointListBuilder()
+                .temperature(ParameterUtils.Temperature.COOL)
+                .humidity(ParameterUtils.Humidity.NEUTRAL, ParameterUtils.Humidity.WET)
+                .continentalness(ParameterUtils.Continentalness.NEAR_INLAND)
+                .erosion(
+                        ParameterUtils.Erosion.EROSION_2,
+                        ParameterUtils.Erosion.EROSION_3,
+                        ParameterUtils.Erosion.EROSION_4,
+                        ParameterUtils.Erosion.EROSION_5
+                )
+                .depth(ParameterUtils.Depth.SURFACE)
+                .build()
+                .forEach(point -> builder.add(point, ModBiomes.AUTUMN_OAK_FOREST));
+
+        // 中～遠内陸：既存のカエデ・秋シラカバと重ならない平坦寄りの地形
+        new ParameterUtils.ParameterPointListBuilder()
+                .temperature(ParameterUtils.Temperature.COOL)
+                .humidity(ParameterUtils.Humidity.NEUTRAL, ParameterUtils.Humidity.WET)
+                .continentalness(
+                        ParameterUtils.Continentalness.MID_INLAND,
+                        ParameterUtils.Continentalness.FAR_INLAND
+                )
+                .erosion(ParameterUtils.Erosion.EROSION_5)
+                .depth(ParameterUtils.Depth.SURFACE)
+                .build()
+                .forEach(point -> builder.add(point, ModBiomes.AUTUMN_OAK_FOREST));
+
+
+
         builder.build().forEach(mapper);
     }
+
+
 }

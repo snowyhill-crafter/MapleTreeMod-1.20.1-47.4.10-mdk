@@ -35,6 +35,12 @@ public class ModBiomeModifiers {
     public static final ResourceKey<BiomeModifier> ADD_MAPLE_YELLOW_TREE =
             createKey("add_maple_yellow_tree");
 
+    public static final ResourceKey<BiomeModifier> ADD_AUTUMN_BIRCH_TREE =
+            createKey("add_autumn_birch_tree");
+
+    public static final ResourceKey<BiomeModifier> ADD_AUTUMN_OAK_TREE =
+            createKey("add_autumn_oak_tree");
+
     //バイオームに生成するメソッド
     public static void bootstrap(BootstapContext<BiomeModifier> context) {
 /*

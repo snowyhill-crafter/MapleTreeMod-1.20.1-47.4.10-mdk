@@ -76,10 +76,44 @@ public class ModBlockStateProvider extends BlockStateProvider {
         simpleBlock(ModBlocks.POTTED_MAPLE_YELLOW_SAPLING.get(), MapleYellowPottedModel);
 
 
+        // --- 1) 苗木 ---
+        ModelFile AutumnBirchSaplingModel = models()
+                .cross(regPath(ModBlocks.AUTUMN_BIRCH_SAPLING.get()),
+                        modLoc("block/autumn_birch_sapling"))
+                .renderType("cutout");
+        simpleBlock(ModBlocks.AUTUMN_BIRCH_SAPLING.get(), AutumnBirchSaplingModel);
+
+// --- 2) 鉢植え苗木 ---
+        ModelFile AutumnBirchPottedModel = models()
+                .withExistingParent(regPath(ModBlocks.POTTED_AUTUMN_BIRCH_SAPLING.get()),
+                        mcLoc("block/flower_pot_cross"))
+                .texture("plant", modLoc("block/autumn_birch_sapling"))
+                .renderType("cutout");
+        simpleBlock(ModBlocks.POTTED_AUTUMN_BIRCH_SAPLING.get(), AutumnBirchPottedModel);
+
+
+        // --- 1) 苗木 ---
+        ModelFile AutumnOakSaplingModel = models()
+                .cross(regPath(ModBlocks.AUTUMN_OAK_SAPLING.get()),
+                        modLoc("block/autumn_oak_sapling"))
+                .renderType("cutout");
+        simpleBlock(ModBlocks.AUTUMN_OAK_SAPLING.get(), AutumnOakSaplingModel);
+
+// --- 2) 鉢植え苗木 ---
+        ModelFile AutumnOakPottedModel = models()
+                .withExistingParent(regPath(ModBlocks.POTTED_AUTUMN_OAK_SAPLING.get()),
+                        mcLoc("block/flower_pot_cross"))
+                .texture("plant", modLoc("block/autumn_oak_sapling"))
+                .renderType("cutout");
+        simpleBlock(ModBlocks.POTTED_AUTUMN_OAK_SAPLING.get(), AutumnOakPottedModel);
+
+
 
         simpleLeaves(ModBlocks.MAPLE_RED_LEAVES);
         simpleLeaves(ModBlocks.MAPLE_ORANGE_LEAVES);
         simpleLeaves(ModBlocks.MAPLE_YELLOW_LEAVES);
+        simpleLeaves(ModBlocks.AUTUMN_BIRCH_LEAVES);
+        simpleLeaves(ModBlocks.AUTUMN_OAK_LEAVES);
 
         logBlock((RotatedPillarBlock) ModBlocks.MAPLE_LOG.get());
         item(ModBlocks.MAPLE_LOG);//ログブロックとアクシズブロックはアイテムモデルを自動生成しないし作っても消される。

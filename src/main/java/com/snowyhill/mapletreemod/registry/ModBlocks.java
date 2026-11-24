@@ -4,9 +4,7 @@ import com.snowyhill.mapletreemod.MapleTreeMod;
 import com.snowyhill.mapletreemod.block.*;
 import com.snowyhill.mapletreemod.client.ModWoodTypes;
 import com.snowyhill.mapletreemod.particle.ModParticleTypes;
-import com.snowyhill.mapletreemod.worldgen.tree.MapleOrangeTreeGrower;
-import com.snowyhill.mapletreemod.worldgen.tree.MapleRedTreeGrower;
-import com.snowyhill.mapletreemod.worldgen.tree.MapleYellowTreeGrower;
+import com.snowyhill.mapletreemod.worldgen.tree.*;
 import net.minecraft.world.level.block.*;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.material.MapColor;
@@ -51,6 +49,29 @@ public class ModBlocks {
             "potted_maple_yellow_sapling",
             () -> new FlowerPotBlock(() -> (FlowerPotBlock) Blocks.FLOWER_POT,
                     ModBlocks.MAPLE_YELLOW_SAPLING,
+                    BlockBehaviour.Properties.copy(Blocks.POTTED_OAK_SAPLING)));
+
+    public static final RegistryObject<Block> AUTUMN_BIRCH_SAPLING = BLOCKS.register(
+            "autumn_birch_sapling",
+            () -> new SaplingBlock(new AutumnBirchTreeGrower(),
+                    BlockBehaviour.Properties.copy(Blocks.OAK_SAPLING)));
+
+    public static final RegistryObject<Block> POTTED_AUTUMN_BIRCH_SAPLING = BLOCKS.register(
+            "potted_autumn_birch_sapling",
+            () -> new FlowerPotBlock(() -> (FlowerPotBlock) Blocks.FLOWER_POT,
+                    ModBlocks.AUTUMN_BIRCH_SAPLING,
+                    BlockBehaviour.Properties.copy(Blocks.POTTED_OAK_SAPLING)));
+
+
+    public static final RegistryObject<Block> AUTUMN_OAK_SAPLING = BLOCKS.register(
+            "autumn_oak_sapling",
+            () -> new SaplingBlock(new AutumnOakTreeGrower(),
+                    BlockBehaviour.Properties.copy(Blocks.OAK_SAPLING)));
+
+    public static final RegistryObject<Block> POTTED_AUTUMN_OAK_SAPLING = BLOCKS.register(
+            "potted_autumn_oak_sapling",
+            () -> new FlowerPotBlock(() -> (FlowerPotBlock) Blocks.FLOWER_POT,
+                    ModBlocks.AUTUMN_OAK_SAPLING,
                     BlockBehaviour.Properties.copy(Blocks.POTTED_OAK_SAPLING)));
 
 
@@ -185,7 +206,7 @@ public class ModBlocks {
             () -> new MapleLeavesBlock(
                     ModParticleTypes.MAPLE_RED_LEAF,
                     BlockBehaviour.Properties.copy(Blocks.OAK_LEAVES).randomTicks()
-            )
+                            .mapColor(MapColor.COLOR_RED))
     );
 
     public static final RegistryObject<Block> MAPLE_ORANGE_LEAVES = BLOCKS.register(
@@ -193,7 +214,7 @@ public class ModBlocks {
             () -> new MapleLeavesBlock(
                     ModParticleTypes.MAPLE_ORANGE_LEAF,
                     BlockBehaviour.Properties.copy(Blocks.OAK_LEAVES).randomTicks()
-            )
+                            .mapColor(MapColor.COLOR_ORANGE))
     );
 
     public static final RegistryObject<Block> MAPLE_YELLOW_LEAVES = BLOCKS.register(
@@ -201,26 +222,59 @@ public class ModBlocks {
             () -> new MapleLeavesBlock(
                     ModParticleTypes.MAPLE_YELLOW_LEAF,
                     BlockBehaviour.Properties.copy(Blocks.OAK_LEAVES).randomTicks()
-            )
+                            .mapColor(MapColor.COLOR_YELLOW))
     );
+
+    public static final RegistryObject<Block> AUTUMN_BIRCH_LEAVES = BLOCKS.register(
+            "autumn_birch_leaves",
+            () -> new MapleLeavesBlock(
+                    ModParticleTypes.AUTUMN_BIRCH_LEAF,
+                    BlockBehaviour.Properties.copy(Blocks.OAK_LEAVES).randomTicks()
+                            .mapColor(MapColor.COLOR_YELLOW))
+    );
+
+    public static final RegistryObject<Block> AUTUMN_OAK_LEAVES = BLOCKS.register(
+            "autumn_oak_leaves",
+            () -> new MapleLeavesBlock(
+                    ModParticleTypes.AUTUMN_OAK_LEAF,
+                    BlockBehaviour.Properties.copy(Blocks.OAK_LEAVES).randomTicks()
+                            .mapColor(MapColor.COLOR_BROWN))
+    );
+
+
+
 
     public static final RegistryObject<Block> MAPLE_RED_LEAF_LITTER = BLOCKS.register(
             "maple_red_leaf_litter",
-            () -> new MapleLeafLitterBlock(
+            () -> new ModLeafLitterBlock(
                     BlockBehaviour.Properties.copy(Blocks.PINK_PETALS)
             )
     );
 
     public static final RegistryObject<Block> MAPLE_ORANGE_LEAF_LITTER = BLOCKS.register(
             "maple_orange_leaf_litter",
-            () -> new MapleLeafLitterBlock(
+            () -> new ModLeafLitterBlock(
                     BlockBehaviour.Properties.copy(Blocks.PINK_PETALS)
             )
     );
 
     public static final RegistryObject<Block> MAPLE_YELLOW_LEAF_LITTER = BLOCKS.register(
             "maple_yellow_leaf_litter",
-            () -> new MapleLeafLitterBlock(
+            () -> new ModLeafLitterBlock(
+                    BlockBehaviour.Properties.copy(Blocks.PINK_PETALS)
+            )
+    );
+
+    public static final RegistryObject<Block> AUTUMN_BIRCH_LEAF_LITTER = BLOCKS.register(
+            "autumn_birch_leaf_litter",
+            () -> new ModLeafLitterBlock(
+                    BlockBehaviour.Properties.copy(Blocks.PINK_PETALS)
+            )
+    );
+
+    public static final RegistryObject<Block> AUTUMN_OAK_LEAF_LITTER = BLOCKS.register(
+            "autumn_oak_leaf_litter",
+            () -> new ModLeafLitterBlock(
                     BlockBehaviour.Properties.copy(Blocks.PINK_PETALS)
             )
     );

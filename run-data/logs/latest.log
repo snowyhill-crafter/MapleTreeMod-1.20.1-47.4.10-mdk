@@ -1,0 +1,42 @@
+[2311月2026 23:51:22.097] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgedatauserdev, --assetIndex, 5, --assetsDir, C:\Users\saltp\.gradle\caches\forge_gradle\assets, --gameDir, ., --fml.forgeVersion, 47.4.10, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412, --mod, mapletreemod, --all, --output, C:\MinecraftModDev\MapleTreeMod-1.20.1-47.4.10-mdk\src\generated\resources, --existing, C:\MinecraftModDev\MapleTreeMod-1.20.1-47.4.10-mdk\src\main\resources]
+[2311月2026 23:51:22.101] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 17.0.16 by Eclipse Adoptium; OS Windows 11 arch amd64 version 10.0
+[2311月2026 23:51:22.236] [main/INFO] [net.minecraftforge.fml.loading.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forgedatauserdev
+[2311月2026 23:51:22.290] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:/C:/Users/saltp/.gradle/caches/modules-2/files-2.1/org.spongepowered/mixin/0.8.5/9d1c0c3a304ae6697ecd477218fa61b850bf57fc/mixin-0.8.5.jar%23128!/ Service=ModLauncher Env=CLIENT
+[2311月2026 23:51:22.548] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\saltp\.gradle\caches\modules-2\files-2.1\net.minecraftforge\javafmllanguage\1.20.1-47.4.10\ccc533c7dd67e0983217197d7549c8b49e7ab453\javafmllanguage-1.20.1-47.4.10.jar is missing mods.toml file
+[2311月2026 23:51:22.551] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\saltp\.gradle\caches\modules-2\files-2.1\net.minecraftforge\lowcodelanguage\1.20.1-47.4.10\e9a2879fe3612ea34b9728ec2633304a1e67d480\lowcodelanguage-1.20.1-47.4.10.jar is missing mods.toml file
+[2311月2026 23:51:22.555] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\saltp\.gradle\caches\modules-2\files-2.1\net.minecraftforge\mclanguage\1.20.1-47.4.10\ec5cefbbc65c67302b8fac317010faab85fa14b9\mclanguage-1.20.1-47.4.10.jar is missing mods.toml file
+[2311月2026 23:51:22.558] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\saltp\.gradle\caches\modules-2\files-2.1\net.minecraftforge\fmlcore\1.20.1-47.4.10\94dae566be650566ea9115a1414ab76bfcf5a804\fmlcore-1.20.1-47.4.10.jar is missing mods.toml file
+[2311月2026 23:51:22.631] [main/INFO] [net.minecraftforge.fml.loading.moddiscovery.JarInJarDependencyLocator/]: No dependencies to load found. Skipping!
+[2311月2026 23:51:26.534] [main/INFO] [mixin/]: Compatibility level set to JAVA_17
+[2311月2026 23:51:26.546] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgedatauserdev' with arguments [--gameDir, ., --assetsDir, C:\Users\saltp\.gradle\caches\forge_gradle\assets, --assetIndex, 5, --mod, mapletreemod, --all, --output, C:\MinecraftModDev\MapleTreeMod-1.20.1-47.4.10-mdk\src\generated\resources, --existing, C:\MinecraftModDev\MapleTreeMod-1.20.1-47.4.10-mdk\src\main\resources]
+[2311月2026 23:51:27.022] [main/INFO] [mixin/]: Remapping refMap terrablender.refmap.json using C:\MinecraftModDev\MapleTreeMod-1.20.1-47.4.10-mdk\build\createSrgToMcp\output.srg
+[2311月2026 23:51:27.027] [main/INFO] [mixin/]: Remapping refMap terrablender.refmap.json using C:\MinecraftModDev\MapleTreeMod-1.20.1-47.4.10-mdk\build\createSrgToMcp\output.srg
+[2311月2026 23:51:27.801] [main/INFO] [net.minecraftforge.data.loading.DatagenModLoader/]: Initializing Data Gatherer for mods [mapletreemod]
+[2311月2026 23:51:37.733] [modloading-worker-0/INFO] [net.minecraftforge.common.ForgeMod/FORGEMOD]: Forge mod loading, version 47.4.10, for MC 1.20.1 with MCP 20230612.114412
+[2311月2026 23:51:37.749] [modloading-worker-0/INFO] [net.minecraftforge.common.MinecraftForge/FORGE]: MinecraftForge v47.4.10 Initialized
+[2311月2026 23:51:39.778] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/saltp/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.4.10_mapped_parchment_2023.09.03-1.20.1/forge-1.20.1-47.4.10_mapped_parchment_2023.09.03-1.20.1-recomp.jar%23191!/assets/.mcassetsroot' uses unexpected schema
+[2311月2026 23:51:39.779] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/saltp/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.4.10_mapped_parchment_2023.09.03-1.20.1/forge-1.20.1-47.4.10_mapped_parchment_2023.09.03-1.20.1-recomp.jar%23191!/data/.mcassetsroot' uses unexpected schema
+[2311月2026 23:51:40.598] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Item Models: mapletreemod
+[2311月2026 23:51:40.644] [main/INFO] [net.minecraft.data.DataGenerator/]: Item Models: mapletreemod finished after 44 ms
+[2311月2026 23:51:40.644] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Block States: mapletreemod
+[2311月2026 23:51:40.933] [main/INFO] [net.minecraft.data.DataGenerator/]: Block States: mapletreemod finished after 289 ms
+[2311月2026 23:51:40.934] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Languages: ja_jp
+[2311月2026 23:51:40.947] [main/INFO] [net.minecraft.data.DataGenerator/]: Languages: ja_jp finished after 11 ms
+[2311月2026 23:51:40.948] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Languages: en_us
+[2311月2026 23:51:40.973] [main/INFO] [net.minecraft.data.DataGenerator/]: Languages: en_us finished after 20 ms
+[2311月2026 23:51:40.973] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Registries
+[2311月2026 23:51:41.040] [main/INFO] [net.minecraft.data.DataGenerator/]: Registries finished after 66 ms
+[2311月2026 23:51:41.040] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Tags for minecraft:worldgen/biome mod id mapletreemod
+[2311月2026 23:51:41.043] [main/INFO] [net.minecraft.data.DataGenerator/]: Tags for minecraft:worldgen/biome mod id mapletreemod finished after 3 ms
+[2311月2026 23:51:41.044] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Tags for minecraft:block mod id mapletreemod
+[2311月2026 23:51:41.055] [main/INFO] [net.minecraft.data.DataGenerator/]: Tags for minecraft:block mod id mapletreemod finished after 11 ms
+[2311月2026 23:51:41.055] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Tags for minecraft:item mod id mapletreemod
+[2311月2026 23:51:41.061] [main/INFO] [net.minecraft.data.DataGenerator/]: Tags for minecraft:item mod id mapletreemod finished after 5 ms
+[2311月2026 23:51:41.061] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Recipes
+[2311月2026 23:51:41.100] [main/INFO] [net.minecraft.data.DataGenerator/]: Recipes finished after 38 ms
+[2311月2026 23:51:41.101] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Loot Tables
+[2311月2026 23:51:41.160] [main/INFO] [net.minecraft.data.DataGenerator/]: Loot Tables finished after 58 ms
+[2311月2026 23:51:41.161] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Global Loot Modifiers : mapletreemod
+[2311月2026 23:51:41.165] [main/INFO] [net.minecraft.data.DataGenerator/]: Global Loot Modifiers : mapletreemod finished after 4 ms
+[2311月2026 23:51:41.165] [main/INFO] [net.minecraft.data.DataGenerator/]: All providers took: 568 ms
+[2311月2026 23:51:41.197] [main/INFO] [net.minecraft.data.HashCache/]: Caching: total files: 258, old count: 258, new count: 259, removed stale: 0, written: 2

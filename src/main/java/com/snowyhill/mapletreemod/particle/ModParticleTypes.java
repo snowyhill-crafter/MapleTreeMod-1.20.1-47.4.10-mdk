@@ -24,4 +24,13 @@ public class ModParticleTypes {
             PARTICLES.register("maple_yellow_leaf",
                     () -> new SimpleParticleType(false));
 
+    public static final RegistryObject<SimpleParticleType> AUTUMN_BIRCH_LEAF =
+            PARTICLES.register("autumn_birch_leaf",
+                    () -> new SimpleParticleType(false));
+
+    public static final RegistryObject<SimpleParticleType> AUTUMN_OAK_LEAF =
+            PARTICLES.register("autumn_oak_leaf",
+                    () -> new SimpleParticleType(false));
+
+
 }

@@ -20,14 +20,17 @@ public class ENUSLanguageProvider extends LanguageProvider {
         addBlock(ModBlocks.MAPLE_RED_SAPLING, "Red Maple Saplings");
         addBlock(ModBlocks.MAPLE_ORANGE_SAPLING, "Orange Maple Saplings");
         addBlock(ModBlocks.MAPLE_YELLOW_SAPLING, "Yellow Maple Saplings");
+        addBlock(ModBlocks.AUTUMN_BIRCH_SAPLING, "Autumn Birch Sapling");
 
         addBlock(ModBlocks.MAPLE_RED_LEAVES, "Red Maple Leaves");
         addBlock(ModBlocks.MAPLE_ORANGE_LEAVES, "Orange Maple Leaves");
         addBlock(ModBlocks.MAPLE_YELLOW_LEAVES, "Yellow Maple Leaves");
+        addBlock(ModBlocks.AUTUMN_BIRCH_LEAVES, "Autumn Birch Leaves");
 
         addBlock(ModBlocks.MAPLE_RED_LEAF_LITTER, "Red Maple Leaf Litter");
         addBlock(ModBlocks.MAPLE_ORANGE_LEAF_LITTER, "Orange Maple Leaf Litter");
         addBlock(ModBlocks.MAPLE_YELLOW_LEAF_LITTER, "Yellow Maple Leaf Litter");
+        addBlock(ModBlocks.AUTUMN_BIRCH_LEAF_LITTER, "Autumn Birch Leaf Litter");
 
         addBlock(ModBlocks.MAPLE_LOG, "Maple Log");
         addBlock(ModBlocks.MAPLE_SAP_LOG, "Maple ");
@@ -57,11 +60,13 @@ public class ENUSLanguageProvider extends LanguageProvider {
         addItem(ModItems.MAPLE_TAFFY, "Maple Taffy");
         addItem(ModItems.MAPLE_COOKIE, "Maple Cookie");
         addBlock(ModBlocks.MAPLE_PANCAKE, "Maple Pancake");
+        addItem(ModItems.OAK_ACORN, "Oak Acorn");
 
         addEntityType(ModEntities.MOD_CHEST_BOAT, "Boat with Chest");
         add("creativetabs.Mod_tab", "mapletreemod");
         add("biome.mapletreemod.maple_forest", "Maple Forest");
-        
+        add("biome.mapletreemod.autumn_birch_forest", "Autumn Birch Forest");
+        add("biome.mapletreemod.autumn_oak_forest", "Autumn Oak Forest");
 
     }
     

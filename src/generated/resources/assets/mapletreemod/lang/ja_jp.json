@@ -1,5 +1,10 @@
 {
+  "biome.mapletreemod.autumn_birch_forest": "秋めくシラカバの森",
+  "biome.mapletreemod.autumn_oak_forest": "秋めくオークの森",
   "biome.mapletreemod.maple_forest": "カエデの森",
+  "block.mapletreemod.autumn_birch_leaf_litter": "秋めくシラカバの落ち葉",
+  "block.mapletreemod.autumn_birch_leaves": "秋めくシラカバの葉",
+  "block.mapletreemod.autumn_birch_sapling": "秋めくシラカバの苗木",
   "block.mapletreemod.maple_button": "カエデのボタン",
   "block.mapletreemod.maple_door": "カエデのドア",
   "block.mapletreemod.maple_fence": "カエデのフェンス",
@@ -34,5 +39,6 @@
   "item.mapletreemod.maple_cookie": "メイプルクッキー",
   "item.mapletreemod.maple_sap_bottle": "カエデの樹液入り瓶",
   "item.mapletreemod.maple_syrup_bottle": "メイプルシロップ入り瓶",
-  "item.mapletreemod.maple_taffy": "メイプルタフィー"
+  "item.mapletreemod.maple_taffy": "メイプルタフィー",
+  "item.mapletreemod.oak_acorn": "ドングリ"
 }
