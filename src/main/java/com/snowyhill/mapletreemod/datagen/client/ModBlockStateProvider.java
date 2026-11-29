@@ -108,12 +108,29 @@ public class ModBlockStateProvider extends BlockStateProvider {
         simpleBlock(ModBlocks.POTTED_AUTUMN_OAK_SAPLING.get(), AutumnOakPottedModel);
 
 
+        // --- 1) 苗木 ---
+        ModelFile AutumnDarkOakSaplingModel = models()
+                .cross(regPath(ModBlocks.AUTUMN_DARK_OAK_SAPLING.get()),
+                        modLoc("block/autumn_dark_oak_sapling"))
+                .renderType("cutout");
+        simpleBlock(ModBlocks.AUTUMN_DARK_OAK_SAPLING.get(), AutumnDarkOakSaplingModel);
+
+// --- 2) 鉢植え苗木 ---
+        ModelFile AutumnDarkOakPottedModel = models()
+                .withExistingParent(regPath(ModBlocks.POTTED_AUTUMN_OAK_SAPLING.get()),
+                        mcLoc("block/flower_pot_cross"))
+                .texture("plant", modLoc("block/autumn_dark_oak_sapling"))
+                .renderType("cutout");
+        simpleBlock(ModBlocks.POTTED_AUTUMN_DARK_OAK_SAPLING.get(), AutumnDarkOakPottedModel);
+
 
         simpleLeaves(ModBlocks.MAPLE_RED_LEAVES);
         simpleLeaves(ModBlocks.MAPLE_ORANGE_LEAVES);
         simpleLeaves(ModBlocks.MAPLE_YELLOW_LEAVES);
         simpleLeaves(ModBlocks.AUTUMN_BIRCH_LEAVES);
         simpleLeaves(ModBlocks.AUTUMN_OAK_LEAVES);
+        simpleLeaves(ModBlocks.AUTUMN_DARK_OAK_LEAVES);
+
 
         logBlock((RotatedPillarBlock) ModBlocks.MAPLE_LOG.get());
         item(ModBlocks.MAPLE_LOG);//ログブロックとアクシズブロックはアイテムモデルを自動生成しないし作っても消される。

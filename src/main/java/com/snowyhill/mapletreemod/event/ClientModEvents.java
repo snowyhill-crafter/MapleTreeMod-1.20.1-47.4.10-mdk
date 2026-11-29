@@ -48,6 +48,11 @@ public class ClientModEvents {
                 MapleLeafParticle.Provider::new
         );
 
+        event.registerSpriteSet(
+                ModParticleTypes.AUTUMN_DARK_OAK_LEAF.get(),
+                MapleLeafParticle.Provider::new
+        );
+
     }
 
     @SubscribeEvent
@@ -76,6 +81,11 @@ public class ClientModEvents {
 
             ItemBlockRenderTypes.setRenderLayer(
                     ModBlocks.AUTUMN_OAK_LEAF_LITTER.get(),
+                    RenderType.cutout()
+            );
+
+            ItemBlockRenderTypes.setRenderLayer(
+                    ModBlocks.AUTUMN_DARK_OAK_LEAF_LITTER.get(),
                     RenderType.cutout()
             );
 

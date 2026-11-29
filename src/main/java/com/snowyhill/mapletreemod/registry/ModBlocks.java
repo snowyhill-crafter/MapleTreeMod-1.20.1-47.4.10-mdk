@@ -74,6 +74,18 @@ public class ModBlocks {
                     ModBlocks.AUTUMN_OAK_SAPLING,
                     BlockBehaviour.Properties.copy(Blocks.POTTED_OAK_SAPLING)));
 
+    public static final RegistryObject<Block> AUTUMN_DARK_OAK_SAPLING = BLOCKS.register(
+            "autumn_dark_oak_sapling",
+            () -> new SaplingBlock(new AutumnDarkOakTreeGrower(),
+                    BlockBehaviour.Properties.copy(Blocks.OAK_SAPLING)));
+
+    public static final RegistryObject<Block> POTTED_AUTUMN_DARK_OAK_SAPLING = BLOCKS.register(
+            "potted_autumn_dark_oak_sapling",
+            () -> new FlowerPotBlock(() -> (FlowerPotBlock) Blocks.FLOWER_POT,
+                    ModBlocks.AUTUMN_DARK_OAK_SAPLING,
+                    BlockBehaviour.Properties.copy(Blocks.POTTED_OAK_SAPLING)));
+
+
 
     public static final RegistryObject<Block> MAPLE_LOG = BLOCKS.register("maple_log",
             () -> new ModStrippableLogBlock(
@@ -241,7 +253,13 @@ public class ModBlocks {
                             .mapColor(MapColor.COLOR_BROWN))
     );
 
-
+    public static final RegistryObject<Block> AUTUMN_DARK_OAK_LEAVES = BLOCKS.register(
+            "autumn_dark_oak_leaves",
+            () -> new MapleLeavesBlock(
+                    ModParticleTypes.AUTUMN_DARK_OAK_LEAF,
+                    BlockBehaviour.Properties.copy(Blocks.OAK_LEAVES).randomTicks()
+                            .mapColor(MapColor.COLOR_PURPLE))
+    );
 
 
     public static final RegistryObject<Block> MAPLE_RED_LEAF_LITTER = BLOCKS.register(
@@ -274,6 +292,13 @@ public class ModBlocks {
 
     public static final RegistryObject<Block> AUTUMN_OAK_LEAF_LITTER = BLOCKS.register(
             "autumn_oak_leaf_litter",
+            () -> new ModLeafLitterBlock(
+                    BlockBehaviour.Properties.copy(Blocks.PINK_PETALS)
+            )
+    );
+
+    public static final RegistryObject<Block> AUTUMN_DARK_OAK_LEAF_LITTER = BLOCKS.register(
+            "autumn_dark_oak_leaf_litter",
             () -> new ModLeafLitterBlock(
                     BlockBehaviour.Properties.copy(Blocks.PINK_PETALS)
             )

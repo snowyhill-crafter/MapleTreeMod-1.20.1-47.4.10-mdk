@@ -40,6 +40,10 @@ public class ModItems {
             () -> new BlockItem(ModBlocks.AUTUMN_OAK_SAPLING.get(), new Item.Properties())
     );
 
+    public static final RegistryObject<Item> AUTUMN_DARK_OAK_SAPLING_ITEM = ITEMS.register("autumn_dark_oak_sapling",
+            () -> new BlockItem(ModBlocks.AUTUMN_DARK_OAK_SAPLING.get(), new Item.Properties())
+    );
+
     public static final RegistryObject<Item> MAPLE_LOG_ITEM = ITEMS.register(
             "maple_log",
             () -> new BlockItem(ModBlocks.MAPLE_LOG.get(), new Item.Properties())
@@ -154,18 +158,21 @@ public class ModItems {
             () -> new BlockItem(ModBlocks.AUTUMN_OAK_LEAVES.get(), new Item.Properties())
     );
 
-
-
-    public static final RegistryObject<Item> OAK_ACORN = ITEMS.register(
-            "oak_acorn",
-            () -> new Item(new Item.Properties()
-                    .food(new FoodProperties.Builder()
-                            .nutrition(2)          // 満腹度 +2（肉1個分）
-                            .saturationMod(0.2F)   // 隠し満腹度
-                            .fast()                // 即食べられる
-                            .build())
-            )
+    public static final RegistryObject<Item> AUTUMN_DARK_OAK_LEAVES_ITEM = ITEMS.register(
+            "autumn_dark_oak_leaves",
+            () -> new BlockItem(ModBlocks.AUTUMN_DARK_OAK_LEAVES.get(), new Item.Properties())
     );
+
+//    public static final RegistryObject<Item> OAK_ACORN = ITEMS.register(
+//            "oak_acorn",
+//            () -> new Item(new Item.Properties()
+//                    .food(new FoodProperties.Builder()
+//                            .nutrition(2)          // 満腹度 +2（肉1個分）
+//                            .saturationMod(0.2F)   // 隠し満腹度
+//                            .fast()                // 即食べられる
+//                            .build())
+//            )
+//    );
 
     public static final RegistryObject<Item> MAPLE_RED_LEAF_LITTER_ITEM =
             ITEMS.register("maple_red_leaf_litter",
@@ -191,6 +198,13 @@ public class ModItems {
             ITEMS.register("autumn_oak_leaf_litter",
                     () -> new BlockItem(ModBlocks.AUTUMN_OAK_LEAF_LITTER.get(),
                             new Item.Properties()));
+
+    public static final RegistryObject<Item> AUTUMN_DARK_OAK_LEAF_LITTER_ITEM =
+            ITEMS.register("autumn_dark_oak_leaf_litter",
+                    () -> new BlockItem(ModBlocks.AUTUMN_DARK_OAK_LEAF_LITTER.get(),
+                            new Item.Properties()));
+
+
 
     public static final RegistryObject<Item> SAP_COLLECTOR_ITEM = ITEMS.register(
             "sap_collector",

@@ -5,7 +5,9 @@ import net.minecraft.core.Registry;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.level.biome.Biome;
+import net.minecraft.world.level.biome.Biomes;
 import net.minecraft.world.level.biome.Climate;
+import net.minecraft.world.level.biome.OverworldBiomeBuilder;
 import terrablender.api.ParameterUtils;
 import terrablender.api.Region;
 import terrablender.api.RegionType;
@@ -37,7 +39,7 @@ public class ModOverworldRegion extends Region {
                         ParameterUtils.Erosion.EROSION_3,
                         ParameterUtils.Erosion.EROSION_4
                 )
-                .depth(ParameterUtils.Depth.SURFACE)
+                .depth(Climate.Parameter.span(-1.0F, 0.0F))//バイオームの縦の重なり対策
                 .build()
                 .forEach(point -> builder.add(point, ModBiomes.MAPLE_FOREST));
 
@@ -54,7 +56,7 @@ public class ModOverworldRegion extends Region {
                         ParameterUtils.Erosion.EROSION_3,
                         ParameterUtils.Erosion.EROSION_4
                 )
-                .depth(ParameterUtils.Depth.SURFACE)
+                .depth(Climate.Parameter.span(-1.0F, 0.0F))//バイオームの縦の重なり対策
                 .build()
                 .forEach(point -> builder.add(point, ModBiomes.AUTUMN_BIRCH_FOREST));
 //秋めくオークの森
@@ -68,7 +70,7 @@ public class ModOverworldRegion extends Region {
                         ParameterUtils.Erosion.EROSION_4,
                         ParameterUtils.Erosion.EROSION_5
                 )
-                .depth(ParameterUtils.Depth.SURFACE)
+                .depth(Climate.Parameter.span(-1.0F, 0.0F))//バイオームの縦の重なり対策
                 .build()
                 .forEach(point -> builder.add(point, ModBiomes.AUTUMN_OAK_FOREST));
 
@@ -81,14 +83,33 @@ public class ModOverworldRegion extends Region {
                         ParameterUtils.Continentalness.FAR_INLAND
                 )
                 .erosion(ParameterUtils.Erosion.EROSION_5)
-                .depth(ParameterUtils.Depth.SURFACE)
+                .depth(Climate.Parameter.span(-1.0F, 0.0F))//バイオームの縦の重なり対策
                 .build()
                 .forEach(point -> builder.add(point, ModBiomes.AUTUMN_OAK_FOREST));
 
 
-
+    // 秋めく暗い森
+new ParameterUtils.ParameterPointListBuilder()
+        .temperature(ParameterUtils.Temperature.COOL)
+        .humidity(ParameterUtils.Humidity.HUMID)
+        .continentalness(
+            ParameterUtils.Continentalness.NEAR_INLAND,
+            ParameterUtils.Continentalness.MID_INLAND,
+            ParameterUtils.Continentalness.FAR_INLAND
+            )
+        .erosion(
+            ParameterUtils.Erosion.EROSION_2,
+            ParameterUtils.Erosion.EROSION_3,
+            ParameterUtils.Erosion.EROSION_4,
+            ParameterUtils.Erosion.EROSION_5
+            )
+        .depth(Climate.Parameter.span(-1.0F, 0.0F))//バイオームの縦の重なり対策
+        .build()
+        .forEach(point -> builder.add(
+    point, ModBiomes.AUTUMN_DARK_FOREST));
+        // バイオームの生成条件をTerraBlenderに反映
         builder.build().forEach(mapper);
     }
 
-
 }
+

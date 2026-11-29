@@ -25,8 +25,9 @@ public class ModTabs {
                         pOutput.accept(ModItems.MAPLE_RED_SAPLING_ITEM.get());
                         pOutput.accept(ModItems.MAPLE_ORANGE_SAPLING_ITEM.get());
                         pOutput.accept(ModItems.MAPLE_YELLOW_SAPLING_ITEM.get());
-                        pOutput.accept(ModItems.AUTUMN_BIRCH_SAPLING_ITEM.get());
                         pOutput.accept(ModItems.AUTUMN_OAK_SAPLING_ITEM.get());
+                        pOutput.accept(ModItems.AUTUMN_BIRCH_SAPLING_ITEM.get());
+                        pOutput.accept(ModItems.AUTUMN_DARK_OAK_SAPLING_ITEM.get());
                         pOutput.accept(ModItems.MAPLE_LOG_ITEM.get());
                         //pOutput.accept(ModItems.MAPLE_SAP_LOG_ITEM.get());
                         pOutput.accept(ModItems.STRIPPED_MAPLE_LOG_ITEM.get());
@@ -52,15 +53,17 @@ public class ModTabs {
                         pOutput.accept(ModItems.MAPLE_RED_LEAVES_ITEM.get());
                         pOutput.accept(ModItems.MAPLE_ORANGE_LEAVES_ITEM.get());
                         pOutput.accept(ModItems.MAPLE_YELLOW_LEAVES_ITEM.get());
-                        pOutput.accept(ModItems.AUTUMN_BIRCH_LEAVES_ITEM.get());
                         pOutput.accept(ModItems.AUTUMN_OAK_LEAVES_ITEM.get());
-                        pOutput.accept(ModItems.OAK_ACORN.get());
+                        pOutput.accept(ModItems.AUTUMN_BIRCH_LEAVES_ITEM.get());
+                        pOutput.accept(ModItems.AUTUMN_DARK_OAK_LEAVES_ITEM.get());
+                        //pOutput.accept(ModItems.OAK_ACORN.get());
 
                         pOutput.accept(ModItems.MAPLE_RED_LEAF_LITTER_ITEM.get());
                         pOutput.accept(ModItems.MAPLE_ORANGE_LEAF_LITTER_ITEM.get());
                         pOutput.accept(ModItems.MAPLE_YELLOW_LEAF_LITTER_ITEM.get());
-                        pOutput.accept(ModItems.AUTUMN_BIRCH_LEAF_LITTER_ITEM.get());
                         pOutput.accept(ModItems.AUTUMN_OAK_LEAF_LITTER_ITEM.get());
+                        pOutput.accept(ModItems.AUTUMN_BIRCH_LEAF_LITTER_ITEM.get());
+                        pOutput.accept(ModItems.AUTUMN_DARK_OAK_LEAF_LITTER_ITEM.get());
 
                         pOutput.accept(ModItems.SAP_COLLECTOR_ITEM.get());
                         pOutput.accept(ModItems.MAPLE_SAP_BOTTLE.get());

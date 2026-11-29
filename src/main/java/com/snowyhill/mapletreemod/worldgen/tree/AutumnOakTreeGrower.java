@@ -13,7 +13,7 @@ public class AutumnOakTreeGrower extends AbstractTreeGrower {
     @Override
     protected ResourceKey<ConfiguredFeature<?, ?>> getConfiguredFeature(RandomSource random, boolean hasFlowers) {
         if (random.nextFloat() < 0.10F) {
-            return ModFeatures.AUTUMN_OAK_BIG_TREE_KEY;
+            return ModFeatures.AUTUMN_FANCY_OAK_TREE_KEY;
         }
         return ModFeatures.AUTUMN_OAK_TREE_KEY;
     }

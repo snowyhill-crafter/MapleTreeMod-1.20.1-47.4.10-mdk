@@ -27,10 +27,17 @@ public class ModBiomes {
             ResourceKey.create(Registries.BIOME,
                     new ResourceLocation(MapleTreeMod.MOD_ID, "autumn_oak_forest"));
 
+    public static final ResourceKey<Biome> AUTUMN_DARK_FOREST =
+            ResourceKey.create(Registries.BIOME,
+                    new ResourceLocation(MapleTreeMod.MOD_ID, "autumn_dark_forest"));
+
+
+
     public static void bootstrap(BootstapContext<Biome> context) {
         context.register(MAPLE_FOREST, MapleForest(context));
         context.register(AUTUMN_BIRCH_FOREST, AutumnBirchForest(context));
         context.register(AUTUMN_OAK_FOREST, AutumnOakForest(context));
+        context.register(AUTUMN_DARK_FOREST, AutumnDarkForest(context));
     }
 
     // OverworldBiomesクラスからコピー
@@ -58,7 +65,7 @@ public class ModBiomes {
 
         spawnBuilder.addSpawn(
                 MobCategory.CREATURE,
-                new MobSpawnSettings.SpawnerData(EntityType.WOLF, 5, 2, 4)
+                new MobSpawnSettings.SpawnerData(EntityType.WOLF, 8, 2, 4)
         );
 
         spawnBuilder.addSpawn(
@@ -107,7 +114,7 @@ public class ModBiomes {
 
         biomeBuilder.addFeature(
                 GenerationStep.Decoration.VEGETAL_DECORATION,
-                ModPlacement.AUTUMN_OAK_TREE
+                ModPlacement.MAPLE_FOREST_AUTUMN_OAK_TREE
         );
 
         biomeBuilder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION,
@@ -131,8 +138,8 @@ public class ModBiomes {
                 // その他の設定
                 .specialEffects((new BiomeSpecialEffects.Builder())
                         // 水を冷たい藍色寄り
-                        .waterColor(0x3A5F8A)
-                        .waterFogColor(0x2A4A6A)
+                        .waterColor(0x4E87B5)
+                        .waterFogColor(0x426D92)
 
                         // 秋の青い空
                         .skyColor(0x5AA2F2)
@@ -202,10 +209,10 @@ public class ModBiomes {
                 .generationSettings(biomeBuilder.build())
                 .mobSpawnSettings(spawnBuilder.build())
                 .specialEffects((new BiomeSpecialEffects.Builder())
-                        .waterColor(0x3A5F8A)
-                        .waterFogColor(0x2A4A6A)
+                        .waterColor(0x4E87B5)
+                        .waterFogColor(0x426D92)
                         .skyColor(0x5AA2F2)
-                        .grassColorOverride(0xDCB74A)
+                        .grassColorOverride(0xB3BF69)
                         .foliageColorOverride(0xC98A3A)
                         .fogColor(0xC0D8FF)
                         .ambientMoodSound(AmbientMoodSettings.LEGACY_CAVE_SETTINGS)
@@ -222,7 +229,12 @@ public class ModBiomes {
         // バニラの森林に準じたオオカミ
         spawnBuilder.addSpawn(
                 MobCategory.CREATURE,
-                new MobSpawnSettings.SpawnerData(EntityType.WOLF, 5, 2, 4)
+                new MobSpawnSettings.SpawnerData(EntityType.WOLF, 8, 2, 4)
+        );
+
+        spawnBuilder.addSpawn(
+                MobCategory.CREATURE,
+                new MobSpawnSettings.SpawnerData(EntityType.RABBIT, 4, 2, 3)
         );
 
         BiomeGenerationSettings.Builder biomeBuilder =
@@ -242,10 +254,8 @@ public class ModBiomes {
                 ModPlacement.AUTUMN_OAK_TREE
         );
 
-        biomeBuilder.addFeature(
-                GenerationStep.Decoration.VEGETAL_DECORATION,
-                ModPlacement.AUTUMN_OAK_BIG_TREE
-        );
+        biomeBuilder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION,
+                ModPlacement.AUTUMN_FANCY_OAK_TREE);
 
         // カエデの森で使用しているキノコを再利用
         biomeBuilder.addFeature(
@@ -264,10 +274,10 @@ public class ModBiomes {
                 .generationSettings(biomeBuilder.build())
                 .mobSpawnSettings(spawnBuilder.build())
                 .specialEffects((new BiomeSpecialEffects.Builder())
-                        .waterColor(0x3A5F8A)
-                        .waterFogColor(0x2A4A6A)
+                        .waterColor(0x4E87B5)
+                        .waterFogColor(0x426D92)
                         .skyColor(0x5AA2F2)
-                        .grassColorOverride(0xDCB74A)
+                        .grassColorOverride(0x9D914E)
                         .foliageColorOverride(0xC98A3A)
                         .fogColor(0xC0D8FF)
                         .ambientMoodSound(AmbientMoodSettings.LEGACY_CAVE_SETTINGS)
@@ -276,6 +286,65 @@ public class ModBiomes {
                 .build();
     }
 
+    private static Biome AutumnDarkForest(BootstapContext<Biome> context) {
+        MobSpawnSettings.Builder spawnBuilder = new MobSpawnSettings.Builder();
+        BiomeDefaultFeatures.farmAnimals(spawnBuilder);
+        BiomeDefaultFeatures.commonSpawns(spawnBuilder);
+
+        BiomeGenerationSettings.Builder biomeBuilder =
+                new BiomeGenerationSettings.Builder(
+                        context.lookup(Registries.PLACED_FEATURE),
+                        context.lookup(Registries.CONFIGURED_CARVER));
+
+        globalOverworldGeneration(biomeBuilder);
+        BiomeDefaultFeatures.addDefaultOres(biomeBuilder);
+        BiomeDefaultFeatures.addForestGrass(biomeBuilder);
+
+        spawnBuilder.addSpawn(
+                MobCategory.CREATURE,
+                new MobSpawnSettings.SpawnerData(EntityType.WOLF, 8, 2, 4)
+        );
 
 
-}
+
+
+
+        biomeBuilder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION,
+                ModPlacement.AUTUMN_DARK_OAK_TREE);
+
+        biomeBuilder.addFeature(
+                GenerationStep.Decoration.VEGETAL_DECORATION,
+                ModPlacement.AUTUMN_FOREST_HUGE_RED_MUSHROOM);
+
+        biomeBuilder.addFeature(
+                GenerationStep.Decoration.VEGETAL_DECORATION,
+                ModPlacement.AUTUMN_FOREST_HUGE_BROWN_MUSHROOM);
+
+        biomeBuilder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION,
+                ModPlacement.AUTUMN_FOREST_BROWN_MUSHROOM);
+        biomeBuilder.addFeature(GenerationStep.Decoration.VEGETAL_DECORATION,
+                ModPlacement.AUTUMN_FOREST_RED_MUSHROOM);
+
+        return new Biome.BiomeBuilder()
+                .hasPrecipitation(true)
+                .downfall(0.8f)
+                .temperature(0.3f)
+                .generationSettings(biomeBuilder.build())
+                .mobSpawnSettings(spawnBuilder.build())
+                .specialEffects(new BiomeSpecialEffects.Builder()
+                        .waterColor(0x4E87B5)
+                        .waterFogColor(0x426D92)
+                        .skyColor(0x6F7394)
+                        .grassColorOverride(0x856452)
+                        .foliageColorOverride(0x793B50)
+                        .fogColor(0xA995AD)
+
+                        .ambientMoodSound(AmbientMoodSettings.LEGACY_CAVE_SETTINGS)
+                        .backgroundMusic(Musics.createGameMusic(SoundEvents.MUSIC_BIOME_FOREST))
+                        .build())
+                .build();
+    }
+
+
+
+    }

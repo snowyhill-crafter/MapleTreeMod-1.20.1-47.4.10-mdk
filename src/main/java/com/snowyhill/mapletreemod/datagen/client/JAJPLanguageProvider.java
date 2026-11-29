@@ -61,12 +61,13 @@ public class JAJPLanguageProvider extends LanguageProvider {
         addItem(ModItems.MAPLE_TAFFY, "メイプルタフィー");
         addItem(ModItems.MAPLE_COOKIE, "メイプルクッキー");
         addBlock(ModBlocks.MAPLE_PANCAKE, "メイプルパンケーキ");
-        addItem(ModItems.OAK_ACORN, "ドングリ");
+        //addItem(ModItems.OAK_ACORN, "ドングリ");
 
         addEntityType(ModEntities.MOD_CHEST_BOAT, "チェスト付きのボート");
         add("creativetabs.Mod_tab", "カエデの木MOD");
         add("biome.mapletreemod.maple_forest", "カエデの森");
         add("biome.mapletreemod.autumn_birch_forest", "秋めくシラカバの森");
         add("biome.mapletreemod.autumn_oak_forest", "秋めくオークの森");
+        add("biome.mapletreemod.autumn_dark_forest", "秋めく暗い森");
     }
 }

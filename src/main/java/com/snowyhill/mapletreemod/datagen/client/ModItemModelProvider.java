@@ -59,11 +59,12 @@ public class ModItemModelProvider extends ItemModelProvider {
         sapling(ModBlocks.MAPLE_YELLOW_SAPLING);
         sapling(ModBlocks.AUTUMN_BIRCH_SAPLING);
         sapling(ModBlocks.AUTUMN_OAK_SAPLING);
+        sapling(ModBlocks.AUTUMN_DARK_OAK_SAPLING);
 
         basicItem(ModItems.MAPLE_SAP_BOTTLE.get());
         basicItem(ModItems.MAPLE_SYRUP_BOTTLE.get());
         basicItem(ModItems.MAPLE_COOKIE.get());
-        basicItem(ModItems.OAK_ACORN.get());
+        //basicItem(ModItems.OAK_ACORN.get());
         //basicItem(ModItems.MAPLE_TAFFY.get()); 専用表示をしている
     }
 

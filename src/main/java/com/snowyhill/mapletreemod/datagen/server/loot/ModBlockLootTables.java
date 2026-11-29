@@ -53,6 +53,12 @@ public class ModBlockLootTables extends BlockLootSubProvider {
         this.add(ModBlocks.POTTED_AUTUMN_OAK_SAPLING.get(),
                 pottedPlantLoot(ModBlocks.AUTUMN_OAK_SAPLING.get()));
 
+        this.dropSelf(ModBlocks.AUTUMN_DARK_OAK_SAPLING.get());
+
+        this.add(ModBlocks.POTTED_AUTUMN_DARK_OAK_SAPLING.get(),
+                pottedPlantLoot(ModBlocks.AUTUMN_DARK_OAK_SAPLING.get()));
+
+
         this.dropSelf(ModBlocks.MAPLE_LOG.get());
         // MAPLE_SAP_LOG: 破壊時にMAPLE_LOGをドロップ
         this.add(ModBlocks.MAPLE_SAP_LOG.get(), LootTable.lootTable()
@@ -217,30 +223,65 @@ public class ModBlockLootTables extends BlockLootSubProvider {
         );
 
 // 秋オークの葉：バニラのオークの葉と同じ基本ドロップ処理を利用する。
-        // createLeavesDrops は以下を処理する（幸運による確率上昇にも対応）。
-        //   - ハサミまたはシルクタッチ：AUTUMN_OAK_LEAVES 自体をドロップ
-        //   - 通常：秋オークの苗木 5%、棒 1～2本 2%（バニラのオークと同じ）
-        // 追加でドングリを独立抽選する（通常5%、苗木と同じ幸運補正）。
-        this.add(ModBlocks.AUTUMN_OAK_LEAVES.get(),
-                block -> createLeavesDrops(
-                        block,
-                        ModBlocks.AUTUMN_OAK_SAPLING.get(),
-                        NORMAL_LEAVES_SAPLING_CHANCES
-                ).withPool(LootPool.lootPool()
-                        .setRolls(ConstantValue.exactly(1))
-                        .add(LootItem.lootTableItem(ModItems.OAK_ACORN.get())
-                                // 苗木と同じ確率（幸運のエンチャントにも対応）
-                                .when(BonusLevelTableCondition.bonusLevelFlatChance(
-                                        Enchantments.BLOCK_FORTUNE,
-                                        NORMAL_LEAVES_SAPLING_CHANCES
-                                ))
-                                // ハサミとシルクタッチではドングリを落とさない
-                                .when(InvertedLootItemCondition.invert(
-                                        MatchTool.toolMatches(ItemPredicate.Builder.item().of(Items.SHEARS))
-                                ))
-                                .when(HAS_NO_SILK_TOUCH)
+        this.add(ModBlocks.AUTUMN_OAK_LEAVES.get(), LootTable.lootTable()
+                .withPool(LootPool.lootPool()
+                        .add(LootItem.lootTableItem(ModBlocks.AUTUMN_OAK_LEAVES.get())
+                                .when(MatchTool.toolMatches(ItemPredicate.Builder.item().of(Items.SHEARS)))
                         )
-                ));
+                )
+                .withPool(LootPool.lootPool()
+                        .add(LootItem.lootTableItem(ModBlocks.AUTUMN_OAK_SAPLING.get())
+                                .when(LootItemRandomChanceCondition.randomChance(0.05f))
+                                .when(
+                                        InvertedLootItemCondition.invert(
+                                                MatchTool.toolMatches(ItemPredicate.Builder.item().of(Items.SHEARS))
+                                        )
+                                )
+                        )
+                )
+                .withPool(LootPool.lootPool()
+                        .add(LootItem.lootTableItem(Items.STICK)
+                                .apply(SetItemCountFunction.setCount(UniformGenerator.between(1, 2)))
+                                .when(LootItemRandomChanceCondition.randomChance(0.02f))
+                                .when(
+                                        InvertedLootItemCondition.invert(
+                                                MatchTool.toolMatches(ItemPredicate.Builder.item().of(Items.SHEARS))
+                                        )
+                                )
+                        )
+                )
+        );
+
+
+
+        this.add(ModBlocks.AUTUMN_DARK_OAK_LEAVES.get(), LootTable.lootTable()
+                .withPool(LootPool.lootPool()
+                        .add(LootItem.lootTableItem(ModBlocks.AUTUMN_DARK_OAK_LEAVES.get())
+                                .when(MatchTool.toolMatches(ItemPredicate.Builder.item().of(Items.SHEARS)))
+                        )
+                )
+                .withPool(LootPool.lootPool()
+                        .add(LootItem.lootTableItem(ModBlocks.AUTUMN_DARK_OAK_SAPLING.get())
+                                .when(LootItemRandomChanceCondition.randomChance(0.05f))
+                                .when(
+                                        InvertedLootItemCondition.invert(
+                                                MatchTool.toolMatches(ItemPredicate.Builder.item().of(Items.SHEARS))
+                                        )
+                                )
+                        )
+                )
+                .withPool(LootPool.lootPool()
+                        .add(LootItem.lootTableItem(Items.STICK)
+                                .apply(SetItemCountFunction.setCount(UniformGenerator.between(1, 2)))
+                                .when(LootItemRandomChanceCondition.randomChance(0.02f))
+                                .when(
+                                        InvertedLootItemCondition.invert(
+                                                MatchTool.toolMatches(ItemPredicate.Builder.item().of(Items.SHEARS))
+                                        )
+                                )
+                        )
+                )
+        );
 
         this.add(ModBlocks.MAPLE_RED_LEAF_LITTER.get(),
                 block -> createPetalsDrops(block));
@@ -255,6 +296,9 @@ public class ModBlockLootTables extends BlockLootSubProvider {
                 block -> createPetalsDrops(block));
 
         this.add(ModBlocks.AUTUMN_OAK_LEAF_LITTER.get(),
+                block -> createPetalsDrops(block));
+
+        this.add(ModBlocks.AUTUMN_DARK_OAK_LEAF_LITTER.get(),
                 block -> createPetalsDrops(block));
 
         this.dropSelf(ModBlocks.SAP_COLLECTOR.get());

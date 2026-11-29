@@ -60,14 +60,14 @@ public class ENUSLanguageProvider extends LanguageProvider {
         addItem(ModItems.MAPLE_TAFFY, "Maple Taffy");
         addItem(ModItems.MAPLE_COOKIE, "Maple Cookie");
         addBlock(ModBlocks.MAPLE_PANCAKE, "Maple Pancake");
-        addItem(ModItems.OAK_ACORN, "Oak Acorn");
+        //addItem(ModItems.OAK_ACORN, "Oak Acorn");
 
         addEntityType(ModEntities.MOD_CHEST_BOAT, "Boat with Chest");
         add("creativetabs.Mod_tab", "mapletreemod");
         add("biome.mapletreemod.maple_forest", "Maple Forest");
         add("biome.mapletreemod.autumn_birch_forest", "Autumn Birch Forest");
         add("biome.mapletreemod.autumn_oak_forest", "Autumn Oak Forest");
-
+        add("biome.mapletreemod.autumn_dark_forest", "Autumn Dark Forest");
     }
     
     

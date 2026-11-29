@@ -17,11 +17,14 @@ import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.levelgen.feature.ConfiguredFeature;
 import net.minecraft.world.level.levelgen.feature.Feature;
 import net.minecraft.world.level.levelgen.feature.configurations.TreeConfiguration;
+import net.minecraft.world.level.levelgen.feature.featuresize.ThreeLayersFeatureSize;
 import net.minecraft.world.level.levelgen.feature.featuresize.TwoLayersFeatureSize;
 import net.minecraft.world.level.levelgen.feature.foliageplacers.BlobFoliagePlacer;
+import net.minecraft.world.level.levelgen.feature.foliageplacers.DarkOakFoliagePlacer;
 import net.minecraft.world.level.levelgen.feature.foliageplacers.FancyFoliagePlacer;
 import net.minecraft.world.level.levelgen.feature.stateproviders.BlockStateProvider;
 import net.minecraft.world.level.levelgen.feature.stateproviders.WeightedStateProvider;
+import net.minecraft.world.level.levelgen.feature.trunkplacers.DarkOakTrunkPlacer;
 import net.minecraft.world.level.levelgen.feature.trunkplacers.FancyTrunkPlacer;
 import net.minecraft.world.level.levelgen.feature.trunkplacers.StraightTrunkPlacer;
 
@@ -54,8 +57,11 @@ public class ModFeatures {
     public static final ResourceKey<ConfiguredFeature<?, ?>> MAPLE_YELLOW_BIG_TREE_KEY =
             registerKey("maple_yellow_big_tree");
 
-    public static final ResourceKey<ConfiguredFeature<?, ?>> AUTUMN_OAK_BIG_TREE_KEY =
-            registerKey("autumn_oak_big_tree");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> AUTUMN_FANCY_OAK_TREE_KEY =
+            registerKey("autumn_fancy_oak_tree");
+
+    public static final ResourceKey<ConfiguredFeature<?, ?>> AUTUMN_DARK_OAK_TREE_KEY =
+            registerKey("autumn_dark_oak_tree");
 
     public static void bootstrap(BootstapContext<ConfiguredFeature<?, ?>> context) {
 
@@ -246,7 +252,7 @@ public class ModFeatures {
                         .build()
         );
 
-        FeatureUtils.register(context, AUTUMN_OAK_BIG_TREE_KEY, Feature.TREE,
+        FeatureUtils.register(context, AUTUMN_FANCY_OAK_TREE_KEY, Feature.TREE,
                 new TreeConfiguration.TreeConfigurationBuilder(
                         BlockStateProvider.simple(Blocks.OAK_LOG),
                         new FancyTrunkPlacer(3, 11, 0),
@@ -259,15 +265,31 @@ public class ModFeatures {
                         ),
 
                         new TwoLayersFeatureSize(0, 0, 0, OptionalInt.of(4))
-                        )
+                )
                         .ignoreVines()
                         .build()
         );
 
-
-
-
+        FeatureUtils.register(context, AUTUMN_DARK_OAK_TREE_KEY, Feature.TREE,
+                new TreeConfiguration.TreeConfigurationBuilder(
+                        BlockStateProvider.simple(Blocks.DARK_OAK_LOG),
+                        new DarkOakTrunkPlacer(6, 2, 1),
+                        BlockStateProvider.simple(ModBlocks.AUTUMN_DARK_OAK_LEAVES.get()),
+                        new DarkOakFoliagePlacer(
+                                ConstantInt.of(0),
+                                ConstantInt.of(0)
+                        ),
+                        new ThreeLayersFeatureSize(1, 1, 0, 1, 2, OptionalInt.empty())
+                )
+                        .decorators(List.of(
+                                new MapleLeafLitterDecorator(ModBlocks.AUTUMN_DARK_OAK_LEAF_LITTER.get())
+                        ))
+                        .ignoreVines()
+                        .build()
+        );
     }
+
+
 
     public static ResourceKey<ConfiguredFeature<?, ?>> registerKey(String name) {
         return ResourceKey.create(

@@ -1,5 +1,6 @@
 {
   "biome.mapletreemod.autumn_birch_forest": "Autumn Birch Forest",
+  "biome.mapletreemod.autumn_dark_forest": "Autumn Dark Forest",
   "biome.mapletreemod.autumn_oak_forest": "Autumn Oak Forest",
   "biome.mapletreemod.maple_forest": "Maple Forest",
   "block.mapletreemod.autumn_birch_leaf_litter": "Autumn Birch Leaf Litter",
@@ -39,6 +40,5 @@
   "item.mapletreemod.maple_cookie": "Maple Cookie",
   "item.mapletreemod.maple_sap_bottle": "Maple Sap Bottle",
   "item.mapletreemod.maple_syrup_bottle": "Maple Syrup Bottle",
-  "item.mapletreemod.maple_taffy": "Maple Taffy",
-  "item.mapletreemod.oak_acorn": "Oak Acorn"
+  "item.mapletreemod.maple_taffy": "Maple Taffy"
 }
