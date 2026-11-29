@@ -64,7 +64,7 @@ public class JAJPLanguageProvider extends LanguageProvider {
         //addItem(ModItems.OAK_ACORN, "ドングリ");
 
         addEntityType(ModEntities.MOD_CHEST_BOAT, "チェスト付きのボート");
-        add("creativetabs.Mod_tab", "カエデの木MOD");
+        add("creativetabs." + MapleTreeMod.MOD_ID, "カエデの木MOD");
         add("biome.mapletreemod.maple_forest", "カエデの森");
         add("biome.mapletreemod.autumn_birch_forest", "秋めくシラカバの森");
         add("biome.mapletreemod.autumn_oak_forest", "秋めくオークの森");

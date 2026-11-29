@@ -18,7 +18,7 @@ public class ModTabs {
     //レジストリにタブを追加
     public static final RegistryObject<CreativeModeTab> MAPLETREEMOD_TAB = TABS.register("mapletreemmod_tab",
             () -> CreativeModeTab.builder()
-                    .title(Component.translatable("creativetabs.Mod_tab"))
+                    .title(Component.translatable("creativetabs." + MapleTreeMod.MOD_ID))
                     .icon(ModItems.MAPLE_RED_SAPLING_ITEM.get()::getDefaultInstance)
                     .displayItems(((pParameters, pOutput) -> {
 
