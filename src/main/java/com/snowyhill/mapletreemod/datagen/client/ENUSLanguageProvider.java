@@ -21,16 +21,22 @@ public class ENUSLanguageProvider extends LanguageProvider {
         addBlock(ModBlocks.MAPLE_ORANGE_SAPLING, "Orange Maple Saplings");
         addBlock(ModBlocks.MAPLE_YELLOW_SAPLING, "Yellow Maple Saplings");
         addBlock(ModBlocks.AUTUMN_BIRCH_SAPLING, "Autumn Birch Sapling");
+        addBlock(ModBlocks.AUTUMN_OAK_SAPLING, "Autumn Oak Sapling");
+        addBlock(ModBlocks.AUTUMN_DARK_OAK_SAPLING, "Autumn Dark Oak Sapling");
 
         addBlock(ModBlocks.MAPLE_RED_LEAVES, "Red Maple Leaves");
         addBlock(ModBlocks.MAPLE_ORANGE_LEAVES, "Orange Maple Leaves");
         addBlock(ModBlocks.MAPLE_YELLOW_LEAVES, "Yellow Maple Leaves");
         addBlock(ModBlocks.AUTUMN_BIRCH_LEAVES, "Autumn Birch Leaves");
+        addBlock(ModBlocks.AUTUMN_OAK_LEAVES, "Autumn Oak Leaves");
+        addBlock(ModBlocks.AUTUMN_DARK_OAK_LEAVES, "Autumn Dark Oak Leaves");
 
         addBlock(ModBlocks.MAPLE_RED_LEAF_LITTER, "Red Maple Leaf Litter");
         addBlock(ModBlocks.MAPLE_ORANGE_LEAF_LITTER, "Orange Maple Leaf Litter");
         addBlock(ModBlocks.MAPLE_YELLOW_LEAF_LITTER, "Yellow Maple Leaf Litter");
         addBlock(ModBlocks.AUTUMN_BIRCH_LEAF_LITTER, "Autumn Birch Leaf Litter");
+        addBlock(ModBlocks.AUTUMN_OAK_LEAF_LITTER, "Autumn Oak Leaf Litter");
+        addBlock(ModBlocks.AUTUMN_DARK_OAK_LEAF_LITTER, "Autumn Dark Oak Leaf Litter");
 
         addBlock(ModBlocks.MAPLE_LOG, "Maple Log");
         addBlock(ModBlocks.MAPLE_SAP_LOG, "Maple ");
@@ -63,7 +69,7 @@ public class ENUSLanguageProvider extends LanguageProvider {
         //addItem(ModItems.OAK_ACORN, "Oak Acorn");
 
         addEntityType(ModEntities.MOD_CHEST_BOAT, "Boat with Chest");
-        add("creativetabs." + MapleTreeMod.MOD_ID, "MapleTreeMOD");
+        add("creativetabs." + MapleTreeMod.MOD_ID, "MapleTreeMod");
         add("biome.mapletreemod.maple_forest", "Maple Forest");
         add("biome.mapletreemod.autumn_birch_forest", "Autumn Birch Forest");
         add("biome.mapletreemod.autumn_oak_forest", "Autumn Oak Forest");
