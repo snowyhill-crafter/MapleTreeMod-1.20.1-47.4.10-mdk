@@ -117,7 +117,7 @@ public class ModBlockStateProvider extends BlockStateProvider {
 
 // --- 2) 鉢植え苗木 ---
         ModelFile AutumnDarkOakPottedModel = models()
-                .withExistingParent(regPath(ModBlocks.POTTED_AUTUMN_OAK_SAPLING.get()),
+                .withExistingParent(regPath(ModBlocks.POTTED_AUTUMN_DARK_OAK_SAPLING.get()),
                         mcLoc("block/flower_pot_cross"))
                 .texture("plant", modLoc("block/autumn_dark_oak_sapling"))
                 .renderType("cutout");
