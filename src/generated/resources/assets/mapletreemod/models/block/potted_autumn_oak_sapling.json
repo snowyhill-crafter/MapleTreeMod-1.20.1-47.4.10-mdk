@@ -2,6 +2,6 @@
   "parent": "minecraft:block/flower_pot_cross",
   "render_type": "minecraft:cutout",
   "textures": {
-    "plant": "mapletreemod:block/autumn_dark_oak_sapling"
+    "plant": "mapletreemod:block/autumn_oak_sapling"
   }
 }

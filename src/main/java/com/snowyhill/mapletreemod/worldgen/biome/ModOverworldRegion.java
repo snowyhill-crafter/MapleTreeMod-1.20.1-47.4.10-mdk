@@ -39,7 +39,10 @@ public class ModOverworldRegion extends Region {
                         ParameterUtils.Erosion.EROSION_3,
                         ParameterUtils.Erosion.EROSION_4
                 )
-                .depth(Climate.Parameter.span(-1.0F, 0.0F))//バイオームの縦の重なり対策
+                .depth(
+                        ParameterUtils.Depth.SURFACE,
+                        ParameterUtils.Depth.FLOOR
+                )//バイオームの縦の重なり対策
                 .build()
                 .forEach(point -> builder.add(point, ModBiomes.MAPLE_FOREST));
 
@@ -56,7 +59,10 @@ public class ModOverworldRegion extends Region {
                         ParameterUtils.Erosion.EROSION_3,
                         ParameterUtils.Erosion.EROSION_4
                 )
-                .depth(Climate.Parameter.span(-1.0F, 0.0F))//バイオームの縦の重なり対策
+                .depth(
+                        ParameterUtils.Depth.SURFACE,
+                        ParameterUtils.Depth.FLOOR
+                )//バイオームの縦の重なり対策
                 .build()
                 .forEach(point -> builder.add(point, ModBiomes.AUTUMN_BIRCH_FOREST));
 //秋めくオークの森
@@ -70,7 +76,10 @@ public class ModOverworldRegion extends Region {
                         ParameterUtils.Erosion.EROSION_4,
                         ParameterUtils.Erosion.EROSION_5
                 )
-                .depth(Climate.Parameter.span(-1.0F, 0.0F))//バイオームの縦の重なり対策
+                .depth(
+                        ParameterUtils.Depth.SURFACE,
+                        ParameterUtils.Depth.FLOOR
+                )//バイオームの縦の重なり対策
                 .build()
                 .forEach(point -> builder.add(point, ModBiomes.AUTUMN_OAK_FOREST));
 
@@ -83,7 +92,10 @@ public class ModOverworldRegion extends Region {
                         ParameterUtils.Continentalness.FAR_INLAND
                 )
                 .erosion(ParameterUtils.Erosion.EROSION_5)
-                .depth(Climate.Parameter.span(-1.0F, 0.0F))//バイオームの縦の重なり対策
+                .depth(
+                        ParameterUtils.Depth.SURFACE,
+                        ParameterUtils.Depth.FLOOR
+                )//バイオームの縦の重なり対策
                 .build()
                 .forEach(point -> builder.add(point, ModBiomes.AUTUMN_OAK_FOREST));
 
@@ -103,7 +115,10 @@ new ParameterUtils.ParameterPointListBuilder()
             ParameterUtils.Erosion.EROSION_4,
             ParameterUtils.Erosion.EROSION_5
             )
-        .depth(Climate.Parameter.span(-1.0F, 0.0F))//バイオームの縦の重なり対策
+        .depth(
+                ParameterUtils.Depth.SURFACE,
+                ParameterUtils.Depth.FLOOR
+        )//バイオームの縦の重なり対策
         .build()
         .forEach(point -> builder.add(
     point, ModBiomes.AUTUMN_DARK_FOREST));
